@@ -1,0 +1,20 @@
+START
+DISPLAY menu
+READ user choice
+IF choice = calculate EMI
+    INPUT principal, rate, years
+    VALIDATE input
+    CONVERT rate to monthly
+    CONVERT years to months
+    CALCULATE EMI
+    CALCULATE total payment
+    CALCULATE interest payable
+    DISPLAY results
+    ASK for EMI breakup
+    IF yes
+        DISPLAY month-wise breakup
+ELSE IF choice = exit
+    STOP
+ELSE
+    DISPLAY invalid option
+END
